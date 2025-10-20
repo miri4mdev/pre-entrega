@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Mi Tienda</title>
+
+  <!-- Fuente externa (Google Fonts) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+
+  <!-- Íconos Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Fuente  -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto:wght@400;500&display=swap"
+    rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/styles.css">
+
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo"><a href="../index.html"><i class="fa-solid fa-bolt"></i> TechZone</a></h1>
+      <ul class="menu">
+        <li><a href="../index.html">Inicio</a></li>       
+        <li><a href="./productos.html">Productos</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+        <li><a href="#">Acerca de</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>               
+    <section class="contacto" id="contact">
+      <h2 class="titulo-contacto">Contacto</h2>
+      <p>¿Tenés alguna duda o querés más información? Escribinos y te responderemos a la brevedad.</p>
+      
+      <form class="form-contacto" action="https://formspree.io/f/mdkwpavk" method="post">
+        <div class="campo">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+        </div>
+
+        <div class="campo">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="tuemail@ejemplo.com" required>
+        </div>
+
+        <div class="campo">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu mensaje..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-enviar"><i class="fa-solid fa-paper-plane"></i> Enviar</button>
+      </form>
+    </section>  
+  </main>
+  <footer>
+    <p>&copy; 2025 TechZone. Todos los derechos reservados.</p>
+  </footer>
+</body>
+
+</html>
